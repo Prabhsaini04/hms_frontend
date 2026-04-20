@@ -15,8 +15,8 @@ jobs:
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
-            cd ~/hms/frontend
+            cd ~/hms/frontend/hms_frontend
             git pull origin main
             npm install
             npm run build
-            pm2 restart hms-frontend
+            pm2 restart hms_frontend
