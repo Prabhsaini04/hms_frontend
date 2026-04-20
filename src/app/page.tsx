@@ -21,12 +21,12 @@ export default function Dashboard() {
     setLoading(true);
     try {
       const [patRes, aptRes, empRes, dptRes, bedRes, admRes] = await Promise.all([
-        fetch('http://localhost:5000/api/patients').catch(() => null),
-        fetch('http://localhost:5000/api/appointments').catch(() => null),
-        fetch('http://localhost:5000/api/employees').catch(() => null),
-        fetch('http://localhost:5000/api/departments').catch(() => null),
-        fetch('http://localhost:5000/api/beds').catch(() => null),
-        fetch('http://localhost:5000/api/admissions').catch(() => null)
+        fetch('http://34.248.118.47/api/patients').catch(() => null),
+        fetch('http://34.248.118.47/api/appointments').catch(() => null),
+        fetch('http://34.248.118.47/api/employees').catch(() => null),
+        fetch('http://34.248.118.47/api/departments').catch(() => null),
+        fetch('http://34.248.118.47/api/beds').catch(() => null),
+        fetch('http://34.248.118.47/api/admissions').catch(() => null)
       ]);
 
       const pats = patRes && patRes.ok ? await patRes.json().catch(() => []) : [];
